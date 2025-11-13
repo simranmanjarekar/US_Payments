@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite>
+<suite name="USPaymentsAutomationSuite">
+<listeners>
+    <listener class-name="Utilities.ExtentUtility"/>
+  </listeners>
+<parameter name="browser" value="chrome"/>
+  <test name="Playwright Tests">
+    <classes>
+      <class name="TestSuite.AddNewSettlementAccount"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- USPaymentsAutomationSuite -->

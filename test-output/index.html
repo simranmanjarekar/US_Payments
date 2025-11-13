@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Default_suite" class="navigator-link">
+              <span class="suite-name border-failed">Default suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
+                    <span>C:\Users\simran.manjarekar\AppData\Local\Temp\testng-eclipse-75925729\testng-customsuite.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Default_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Default_suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Default_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Default_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Default_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Default_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">26 methods, 1 failed,   25 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Default_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enterExistingName">enterExistingName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Default_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods passed suite-Default_suite"> (hide)</a> <!-- hide-methods passed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods passed suite-Default_suite"> (show)</a> <!-- show-methods passed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Default_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="AddSAPageVisibilityTest">AddSAPageVisibilityTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="DeleteExistingSA">DeleteExistingSA</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="SAPageVisibilityTest">SAPageVisibilityTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="clickingOnAddWithAllFieldsBlankTest">clickingOnAddWithAllFieldsBlankTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enabledAddendaToggBtnTest">enabledAddendaToggBtnTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enabledBreakdownBtnAndClickOnAddBtn">enabledBreakdownBtnAndClickOnAddBtn</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enterBankAccTest">enterBankAccTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enterRoutineNumberTest">enterRoutineNumberTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enterValidACHNameTest">enterValidACHNameTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enterValidHoursMinutesAM_PMTest">enterValidHoursMinutesAM_PMTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enterValidNameTest">enterValidNameTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="enterValidNumberInFloatDurationTest">enterValidNumberInFloatDurationTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="errorMsgForClickOnAddBtnWithoutSelectionTest">errorMsgForClickOnAddBtnWithoutSelectionTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="loginTest">loginTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="navigateToUSPaymentUrlTest">navigateToUSPaymentUrlTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectACHBatchGroupTest">selectACHBatchGroupTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectACHXferTimeTest">selectACHXferTimeTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectBillerPayoutsTest">selectBillerPayoutsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectChargeBackTypeTest">selectChargeBackTypeTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectRetailerCashPullSweepPayoutsTest">selectRetailerCashPullSweepPayoutsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectRetailerDailySweepTest">selectRetailerDailySweepTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectValidNetTypeTest">selectValidNetTypeTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectValidStandardClassCodeTest">selectValidStandardClassCodeTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="selectingValidRetailerOrBillerTest">selectingValidRetailerOrBillerTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="TestSuite.AddNewSettlementAccount" class="method navigator-link" hash-for-method="validateSettlementDropdownOptionsTest">validateSettlementDropdownOptionsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Default_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">TestSuite.AddNewSettlementAccount</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterExistingName">
+                  </a> <!-- enterExistingName -->
+                  <span class="method-name">enterExistingName</span>
+                  <div class="stack-trace">java.lang.AssertionError: Error message not displayed for existing name expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at PageObjects.AddNewSettlementAccountPage.validateErrorDisplayedForExistingName(AddNewSettlementAccountPage.java:413)
+	at TestSuite.AddNewSettlementAccount.enterExistingName(AddNewSettlementAccount.java:106)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">TestSuite.AddNewSettlementAccount</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="AddSAPageVisibilityTest">
+                  </a> <!-- AddSAPageVisibilityTest -->
+                  <span class="method-name">AddSAPageVisibilityTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="DeleteExistingSA">
+                  </a> <!-- DeleteExistingSA -->
+                  <span class="method-name">DeleteExistingSA</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SAPageVisibilityTest">
+                  </a> <!-- SAPageVisibilityTest -->
+                  <span class="method-name">SAPageVisibilityTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="clickingOnAddWithAllFieldsBlankTest">
+                  </a> <!-- clickingOnAddWithAllFieldsBlankTest -->
+                  <span class="method-name">clickingOnAddWithAllFieldsBlankTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enabledAddendaToggBtnTest">
+                  </a> <!-- enabledAddendaToggBtnTest -->
+                  <span class="method-name">enabledAddendaToggBtnTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enabledBreakdownBtnAndClickOnAddBtn">
+                  </a> <!-- enabledBreakdownBtnAndClickOnAddBtn -->
+                  <span class="method-name">enabledBreakdownBtnAndClickOnAddBtn</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterBankAccTest">
+                  </a> <!-- enterBankAccTest -->
+                  <span class="method-name">enterBankAccTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterRoutineNumberTest">
+                  </a> <!-- enterRoutineNumberTest -->
+                  <span class="method-name">enterRoutineNumberTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterValidACHNameTest">
+                  </a> <!-- enterValidACHNameTest -->
+                  <span class="method-name">enterValidACHNameTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterValidHoursMinutesAM_PMTest">
+                  </a> <!-- enterValidHoursMinutesAM_PMTest -->
+                  <span class="method-name">enterValidHoursMinutesAM_PMTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterValidNameTest">
+                  </a> <!-- enterValidNameTest -->
+                  <span class="method-name">enterValidNameTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterValidNumberInFloatDurationTest">
+                  </a> <!-- enterValidNumberInFloatDurationTest -->
+                  <span class="method-name">enterValidNumberInFloatDurationTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="errorMsgForClickOnAddBtnWithoutSelectionTest">
+                  </a> <!-- errorMsgForClickOnAddBtnWithoutSelectionTest -->
+                  <span class="method-name">errorMsgForClickOnAddBtnWithoutSelectionTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginTest">
+                  </a> <!-- loginTest -->
+                  <span class="method-name">loginTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="navigateToUSPaymentUrlTest">
+                  </a> <!-- navigateToUSPaymentUrlTest -->
+                  <span class="method-name">navigateToUSPaymentUrlTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectACHBatchGroupTest">
+                  </a> <!-- selectACHBatchGroupTest -->
+                  <span class="method-name">selectACHBatchGroupTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectACHXferTimeTest">
+                  </a> <!-- selectACHXferTimeTest -->
+                  <span class="method-name">selectACHXferTimeTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectBillerPayoutsTest">
+                  </a> <!-- selectBillerPayoutsTest -->
+                  <span class="method-name">selectBillerPayoutsTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectChargeBackTypeTest">
+                  </a> <!-- selectChargeBackTypeTest -->
+                  <span class="method-name">selectChargeBackTypeTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectRetailerCashPullSweepPayoutsTest">
+                  </a> <!-- selectRetailerCashPullSweepPayoutsTest -->
+                  <span class="method-name">selectRetailerCashPullSweepPayoutsTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectRetailerDailySweepTest">
+                  </a> <!-- selectRetailerDailySweepTest -->
+                  <span class="method-name">selectRetailerDailySweepTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectValidNetTypeTest">
+                  </a> <!-- selectValidNetTypeTest -->
+                  <span class="method-name">selectValidNetTypeTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectValidStandardClassCodeTest">
+                  </a> <!-- selectValidStandardClassCodeTest -->
+                  <span class="method-name">selectValidStandardClassCodeTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectingValidRetailerOrBillerTest">
+                  </a> <!-- selectingValidRetailerOrBillerTest -->
+                  <span class="method-name">selectingValidRetailerOrBillerTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="validateSettlementDropdownOptionsTest">
+                  </a> <!-- validateSettlementDropdownOptionsTest -->
+                  <span class="method-name">validateSettlementDropdownOptionsTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+        </div> <!-- panel Default_suite -->
+        <div panel-name="test-xml-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\simran.manjarekar\AppData\Local\Temp\testng-eclipse-75925729\testng-customsuite.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;TestSuite.AddNewSettlementAccount&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Default test --&gt;
+&lt;/suite&gt; &lt;!-- Default suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Default test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Default_suite');
+function tableData_Default_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(26);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'navigateToUSPaymentUrlTest')
+data.setCell(0, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(0, 3, 29509);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'loginTest')
+data.setCell(1, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(1, 3, 22674);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'DeleteExistingSA')
+data.setCell(2, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(2, 3, 5241);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'enabledBreakdownBtnAndClickOnAddBtn')
+data.setCell(3, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(3, 3, 3390);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'SAPageVisibilityTest')
+data.setCell(4, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(4, 3, 2200);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'selectingValidRetailerOrBillerTest')
+data.setCell(5, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(5, 3, 1403);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'enterValidHoursMinutesAM_PMTest')
+data.setCell(6, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(6, 3, 1070);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'errorMsgForClickOnAddBtnWithoutSelectionTest')
+data.setCell(7, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(7, 3, 1058);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'selectRetailerDailySweepTest')
+data.setCell(8, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(8, 3, 612);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'selectChargeBackTypeTest')
+data.setCell(9, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(9, 3, 460);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'selectACHBatchGroupTest')
+data.setCell(10, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(10, 3, 454);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'selectValidNetTypeTest')
+data.setCell(11, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(11, 3, 450);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'enterValidNumberInFloatDurationTest')
+data.setCell(12, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(12, 3, 432);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'selectValidStandardClassCodeTest')
+data.setCell(13, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(13, 3, 354);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'selectACHXferTimeTest')
+data.setCell(14, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(14, 3, 334);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'selectRetailerCashPullSweepPayoutsTest')
+data.setCell(15, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(15, 3, 276);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'enterBankAccTest')
+data.setCell(16, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(16, 3, 248);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'selectBillerPayoutsTest')
+data.setCell(17, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(17, 3, 241);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'enabledAddendaToggBtnTest')
+data.setCell(18, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(18, 3, 231);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'validateSettlementDropdownOptionsTest')
+data.setCell(19, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(19, 3, 228);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'AddSAPageVisibilityTest')
+data.setCell(20, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(20, 3, 211);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'enterRoutineNumberTest')
+data.setCell(21, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(21, 3, 203);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'enterValidACHNameTest')
+data.setCell(22, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(22, 3, 202);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'enterValidNameTest')
+data.setCell(23, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(23, 3, 160);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'enterExistingName')
+data.setCell(24, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(24, 3, 141);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'clickingOnAddWithAllFieldsBlankTest')
+data.setCell(25, 2, 'TestSuite.AddNewSettlementAccount')
+data.setCell(25, 3, 85);
+window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Default_suite">
+              </div> <!-- times-div-Default_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">TestSuite.AddNewSettlementAccount</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">beforeClass(chrome)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">navigateToUSPaymentUrlTest</span>
+                <span class="method-start">4384 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginTest</span>
+                <span class="method-start">34101 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">SAPageVisibilityTest</span>
+                <span class="method-start">56790 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">DeleteExistingSA</span>
+                <span class="method-start">59001 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">AddSAPageVisibilityTest</span>
+                <span class="method-start">64256 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">errorMsgForClickOnAddBtnWithoutSelectionTest</span>
+                <span class="method-start">64478 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">validateSettlementDropdownOptionsTest</span>
+                <span class="method-start">65556 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectBillerPayoutsTest</span>
+                <span class="method-start">65805 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectRetailerCashPullSweepPayoutsTest</span>
+                <span class="method-start">66068 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectRetailerDailySweepTest</span>
+                <span class="method-start">66356 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">clickingOnAddWithAllFieldsBlankTest</span>
+                <span class="method-start">66976 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectingValidRetailerOrBillerTest</span>
+                <span class="method-start">67073 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">enterExistingName</span>
+                <span class="method-start">68491 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">enterValidNameTest</span>
+                <span class="method-start">68888 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">enterValidACHNameTest</span>
+                <span class="method-start">69062 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">enterValidHoursMinutesAM_PMTest</span>
+                <span class="method-start">69276 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">enterValidNumberInFloatDurationTest</span>
+                <span class="method-start">70359 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">enterBankAccTest</span>
+                <span class="method-start">70807 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">enterRoutineNumberTest</span>
+                <span class="method-start">71071 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectValidStandardClassCodeTest</span>
+                <span class="method-start">71286 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectValidNetTypeTest</span>
+                <span class="method-start">71653 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectACHXferTimeTest</span>
+                <span class="method-start">72117 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectChargeBackTypeTest</span>
+                <span class="method-start">72467 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">selectACHBatchGroupTest</span>
+                <span class="method-start">72941 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">enabledAddendaToggBtnTest</span>
+                <span class="method-start">73415 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">enabledBreakdownBtnAndClickOnAddBtn</span>
+                <span class="method-start">73655 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">77059 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
